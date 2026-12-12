@@ -4,7 +4,7 @@
 
 > AI Agent Skills 精选集合 —— 自动收录 GitHub 上优质 Skills、Rules、MCP Servers、Prompts 等资源
 
-![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-6650-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-24677k%2B-yellow?style=flat-square) ![今日新增](https://img.shields.io/badge/%E4%BB%8A%E6%97%A5%E6%96%B0%E5%A2%9E-38-green?style=flat-square) ![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026-12-11-orange?style=flat-square)
+![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-6657-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-24718k%2B-yellow?style=flat-square) ![今日新增](https://img.shields.io/badge/%E4%BB%8A%E6%97%A5%E6%96%B0%E5%A2%9E-7-green?style=flat-square) ![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026-12-12-orange?style=flat-square)
 
 ---
 
@@ -18,11 +18,11 @@
 
 | 分类 | 数量 | 占比 |
 |------|-----:|-----:|
-| 🤖 AI & 机器学习 | 5010 | █████████████████████████ 75.3% |
+| 🤖 AI & 机器学习 | 5015 | █████████████████████████ 75.3% |
 | 🔌 MCP 服务 | 174 | █ 2.6% |
 | 📏 Cursor Rules | 23 | █ 0.3% |
 | 💬 提示词工程 | 209 | █ 3.1% |
-| 🔧 开发工具 | 849 | ████ 12.8% |
+| 🔧 开发工具 | 851 | ████ 12.8% |
 | 🌐 Web 开发 | 54 | █ 0.8% |
 | ☁️ 云服务 & DevOps | 35 | █ 0.5% |
 | 🔐 安全 | 79 | █ 1.2% |
@@ -34,40 +34,40 @@
 
 ---
 
-## 🔥 每日热门 (2026-12-11)
+## 🔥 每日热门 (2026-12-12)
 
 | # | 项目 | ⭐ | 📈 日增 | 描述 |
 |:-:|------|---:|-------:|------|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 174,735 | +3272 | Orca is the next-gen IDE for working with a fleet ... |
-| 2 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | 62,145 | +3062 | AI-powered job application framework built on Clau... |
-| 3 | [chopratejas/headroom](https://github.com/chopratejas/headroom) | 42,866 | +2562 | Compress tool outputs, logs, files, and RAG chunks... |
+| 1 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | 62,145 | +3062 | AI-powered job application framework built on Clau... |
+| 2 | [chopratejas/headroom](https://github.com/chopratejas/headroom) | 42,866 | +2562 | Compress tool outputs, logs, files, and RAG chunks... |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | 176,846 | +2111 | Orca is the next-gen IDE for working with a fleet ... |
 | 4 | [NanmiCoder/claude-code-haha](https://github.com/NanmiCoder/claude-code-haha) | 3,703 | +1736 | Claude Code leaked source - locally runnable versi... |
 | 5 | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | 126,350 | +1728 | A single CLAUDE.md file to improve Claude Code beh... |
 | 6 | [block/goose](https://github.com/block/goose) | 37,599 | +1484 | an open source, extensible AI agent that goes beyo... |
-| 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 96,487 | +1171 | The best way to control Claude Code, Codex and mor... |
-| 8 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,203 | +986 | 经纪人利用性能优化系统,技能,本能,记忆,安全,以及对克劳德代码,Codex,Cowork等领域的研... |
-| 9 | [safishamsi/graphify](https://github.com/safishamsi/graphify) | 76,579 | +926 | AI coding assistant skill (Claude Code, Codex, Ope... |
-| 10 | [Lum1104/Understand-Anything](https://github.com/Lum1104/Understand-Anything) | 54,921 | +916 | Claude Code skills that turn any codebase into an ... |
-| 11 | [mattpocock/skills](https://github.com/mattpocock/skills) | 344,759 | +716 | My personal directory of skills, straight from my ... |
-| 12 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 12,743 | +658 | Open-source skills for designing and reviewing sof... |
-| 13 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 208,842 | +631 | Makes your AI agent think like the laziest senior ... |
-| 14 | [mcncarl/jianying-headless](https://github.com/mcncarl/jianying-headless) | 3,773 | +581 | Private source preview: native Jianying drafts, is... |
-| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,103 | +529 | The agent harness performance optimization system.... |
-| 16 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 28,199 | +522 | Claude Code skill for short films with no video mo... |
-| 17 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 77,969 | +517 | World's first open-source, agentic video productio... |
-| 18 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 107,722 | +507 | Any agent Skill: generate beautiful architecture d... |
-| 19 | [heydamir/unslop](https://github.com/heydamir/unslop) | 28,978 | +492 | A Claude skill that turns vibecoded, AI-looking UI... |
-| 20 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 138,964 | +490 | Collection of DESIGN.md files that capture design ... |
+| 7 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 85,825 | +1393 | A coding-agent skill for multi-phase security audi... |
+| 8 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 37,375 | +1236 | 我们是文本虚拟化层. |
+| 9 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 97,593 | +1106 | The best way to control Claude Code, Codex and mor... |
+| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 209,939 | +1097 | Makes your AI agent think like the laziest senior ... |
+| 11 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,203 | +986 | 经纪人利用性能优化系统,技能,本能,记忆,安全,以及对克劳德代码,Codex,Cowork等领域的研... |
+| 12 | [safishamsi/graphify](https://github.com/safishamsi/graphify) | 76,579 | +926 | AI coding assistant skill (Claude Code, Codex, Ope... |
+| 13 | [Lum1104/Understand-Anything](https://github.com/Lum1104/Understand-Anything) | 54,921 | +916 | Claude Code skills that turn any codebase into an ... |
+| 14 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 12,743 | +658 | Open-source skills for designing and reviewing sof... |
+| 15 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 108,369 | +647 | Any agent Skill: generate beautiful architecture d... |
+| 16 | [mcncarl/jianying-headless](https://github.com/mcncarl/jianying-headless) | 3,773 | +581 | Private source preview: native Jianying drafts, is... |
+| 17 | [mattpocock/skills](https://github.com/mattpocock/skills) | 345,336 | +577 | My personal directory of skills, straight from my ... |
+| 18 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 77,969 | +517 | World's first open-source, agentic video productio... |
+| 19 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 28,707 | +508 | Claude Code skill for short films with no video mo... |
+| 20 | [badlogic/pi-mono](https://github.com/badlogic/pi-mono) | 45,782 | +477 | AI agent toolkit: coding agent CLI, unified LLM AP... |
 
 ---
 
 ## 📁 分类目录
 
-- [🤖 AI & 机器学习](#ai-ml) (5010)
+- [🤖 AI & 机器学习](#ai-ml) (5015)
 - [🔌 MCP 服务](#mcp) (174)
 - [📏 Cursor Rules](#cursor-rules) (23)
 - [💬 提示词工程](#prompts) (209)
-- [🔧 开发工具](#dev-tools) (849)
+- [🔧 开发工具](#dev-tools) (851)
 - [🌐 Web 开发](#web) (54)
 - [☁️ 云服务 & DevOps](#cloud) (35)
 - [🔐 安全](#security) (79)
@@ -83,46 +83,46 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 344,759 | Shell | My personal directory of skills, straight from my .claude directory. |
-| [obra/superpowers](https://github.com/obra/superpowers) | 336,225 | Shell | An agentic skills framework & software development methodology that wo... |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,103 | JavaScript | The agent harness performance optimization system. Skills, instincts, ... |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 345,336 | Shell | My personal directory of skills, straight from my .claude directory. |
+| [obra/superpowers](https://github.com/obra/superpowers) | 336,649 | Shell | An agentic skills framework & software development methodology that wo... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,562 | JavaScript | The agent harness performance optimization system. Skills, instincts, ... |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 241,485 | TypeScript | Your own personal AI assistant. Any OS. Any Platform. The lobster way.... |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 240,016 | - | A single CLAUDE.md file to improve Claude Code behavior, derived from ... |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 232,424 | TypeScript | The open source coding agent. |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 208,842 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The... |
-| [anthropics/skills](https://github.com/anthropics/skills) | 206,957 | Python | Public repository for Agent Skills |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,630 | Rust | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC... |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 240,300 | - | A single CLAUDE.md file to improve Claude Code behavior, derived from ... |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 232,575 | TypeScript | The open source coding agent. |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 209,939 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The... |
+| [anthropics/skills](https://github.com/anthropics/skills) | 207,257 | Python | Public repository for Agent Skills |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,600 | Rust | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC... |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,251 | Python | AutoGPT is the vision of accessible AI for everyone, to use and to bui... |
 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,203 | JavaScript | The agent harness performance optimization system. Skills, instincts, ... |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 179,832 | HTML | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts f... |
-| [stablyai/orca](https://github.com/stablyai/orca) | 174,735 | TypeScript | Orca is the next-gen IDE for working with a fleet of parallel agents. ... |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,841 | TypeScript | Production-ready platform for agentic workflow development. |
-| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,850 | Java | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 159,712 | Python | AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemin... |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 158,960 | Shell | Claude Code is an agentic coding tool that lives in your terminal, und... |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,231 | Python | Langflow is a powerful tool for building and deploying AI-powered agen... |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 179,888 | HTML | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts f... |
+| [stablyai/orca](https://github.com/stablyai/orca) | 176,846 | TypeScript | Orca is the next-gen IDE for working with a fleet of parallel agents. ... |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,889 | TypeScript | Production-ready platform for agentic workflow development. |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 160,072 | Python | AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemin... |
+| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,864 | Java | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,043 | Shell | Claude Code is an agentic coding tool that lives in your terminal, und... |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,239 | Python | Langflow is a powerful tool for building and deploying AI-powered agen... |
 | [f/awesome-chatgpt-prompts](https://github.com/f/prompts.chat) | 149,350 | HTML | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts f... |
-| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 147,619 | Python | Collection of awesome LLM apps with AI Agents and RAG using OpenAI, An... |
-| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,126 | - | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devi... |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 143,515 | TypeScript | Use Garry Tan's exact Claude Code setup: 6 opinionated tools that serv... |
-| [openai/codex](https://github.com/openai/codex) | 137,950 | Rust | Lightweight coding agent that runs in your terminal |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 128,166 | - | Taste-Skill (High-Agency Frontend) - gives your AI good taste. stops t... |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | 126,718 | TypeScript | AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libr... |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 147,696 | Python | Collection of awesome LLM apps with AI Agents and RAG using OpenAI, An... |
+| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,138 | - | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devi... |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 143,699 | TypeScript | Use Garry Tan's exact Claude Code setup: 6 opinionated tools that serv... |
+| [openai/codex](https://github.com/openai/codex) | 138,035 | Rust | Lightweight coding agent that runs in your terminal |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 128,541 | - | Taste-Skill (High-Agency Frontend) - gives your AI good taste. stops t... |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 126,866 | TypeScript | AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libr... |
 | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | 126,350 | - | A single CLAUDE.md file to improve Claude Code behavior, derived from ... |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,128 | Python | 🪨 why use many token when few token do trick — Claude Code skill that ... |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 125,232 | Rust | The design vocabulary for your coding agent. Steer with polish and bol... |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 124,121 | Shell | Production-grade engineering skills for AI coding agents. |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122,556 | TypeScript | A Claude Code plugin that automatically captures everything Claude doe... |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 107,722 | JavaScript | Any agent Skill: generate beautiful architecture diagrams with dark/li... |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,294 | Python | 🪨 why use many token when few token do trick — Claude Code skill that ... |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 125,618 | Rust | The design vocabulary for your coding agent. Steer with polish and bol... |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 124,288 | Shell | Production-grade engineering skills for AI coding agents. |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122,650 | TypeScript | A Claude Code plugin that automatically captures everything Claude doe... |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 108,369 | JavaScript | Any agent Skill: generate beautiful architecture diagrams with dark/li... |
 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 102,969 | Rust | π RuView turns commodity WiFi signals into real-time spatial intellige... |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 100,885 | TypeScript | 🎨 Local-first open replica of Anthropic's Claude Design. ⚡ 19 Skills ·... |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 98,573 | TypeScript | Open-source AI video editor: edit your own footage, or create and rema... |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 96,487 | TypeScript | The best way to control Claude Code, Codex and more from any computer ... |
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 96,167 | TypeScript | Graphs that teach > graphs that impress. Turn any code into an interac... |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,486 | TypeScript | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (1... |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 92,756 | TypeScript | Model Context Protocol Servers |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 87,903 | JavaScript | Open-source AI job search: scan job portals, evaluate listings into a ... |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 86,974 | Python | World's first open-source, agentic video production system. 12 product... |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 98,912 | TypeScript | Open-source AI video editor: edit your own footage, or create and rema... |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 97,593 | TypeScript | The best way to control Claude Code, Codex and more from any computer ... |
+| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 96,243 | TypeScript | Graphs that teach > graphs that impress. Turn any code into an interac... |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,621 | TypeScript | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (1... |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 92,787 | TypeScript | Model Context Protocol Servers |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 88,049 | JavaScript | Open-source AI job search: scan job portals, evaluate listings into a ... |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 87,119 | Python | World's first open-source, agentic video production system. 12 product... |
 
 ---
 
@@ -130,44 +130,44 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,043 | - | A collection of MCP servers. |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,079 | - | A collection of MCP servers. |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 96,048 | TypeScript | An open-source AI agent that brings the power of Gemini directly into ... |
 | [pascalorg/editor](https://github.com/pascalorg/editor) | 25,376 | TypeScript | Open-source 3D architectural editor with a local CLI, MCP tools, and p... |
 | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 23,240 | TypeScript | A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8... |
-| [x-hw/amazing-qr](https://github.com/x-hw/amazing-qr) | 10,877 | Python | 💮 amazing QRCode generator (supporting animated gif) - amazing 二维码生成器（... |
-| [yzfly/Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) | 7,909 | - | MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients |
-| [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | 7,555 | Go | A community driven registry service for Model Context Protocol (MCP) s... |
-| [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) | 6,644 | TypeScript | A Model Context Protocol (MCP) server and CLI that provides tools for ... |
+| [x-hw/amazing-qr](https://github.com/x-hw/amazing-qr) | 10,880 | Python | 💮 amazing QRCode generator (supporting animated gif) - amazing 二维码生成器（... |
+| [yzfly/Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) | 7,910 | - | MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients |
+| [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | 7,560 | Go | A community driven registry service for Model Context Protocol (MCP) s... |
+| [getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) | 6,646 | TypeScript | A Model Context Protocol (MCP) server and CLI that provides tools for ... |
 | [MinishLab/semble](https://github.com/MinishLab/semble) | 6,419 | Python | Fast and Accurate Code Search for Agents. Uses ~98% fewer tokens than ... |
 | [getsentry/XcodeBuildMCP](https://github.com/getsentry/XcodeBuildMCP) | 6,414 | TypeScript | A Model Context Protocol (MCP) server and CLI that provides tools for ... |
-| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | 5,432 | - | A collection of remote MCP servers. |
+| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | 5,508 | - | A collection of remote MCP servers. |
 | [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) | 5,382 | TypeScript | 5ire is a cross-platform desktop AI assistant, MCP client. It compatib... |
-| [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) | 4,423 | - | A curated list of Model Context Protocol (MCP) servers |
-| [evalstate/fast-agent](https://github.com/evalstate/fast-agent) | 3,991 | Python | Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP S... |
-| [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | 3,650 | Python | Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tas... |
-| [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) | 3,296 | Python | MCP, CLI, Skills for searching and downloading academic papers from mu... |
-| [stacklok/toolhive](https://github.com/stacklok/toolhive) | 2,380 | Go | ToolHive is an enterprise-grade platform for running and managing Mode... |
+| [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) | 4,424 | - | A curated list of Model Context Protocol (MCP) servers |
+| [evalstate/fast-agent](https://github.com/evalstate/fast-agent) | 3,992 | Python | Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP S... |
+| [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | 3,655 | Python | Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tas... |
+| [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) | 3,305 | Python | MCP, CLI, Skills for searching and downloading academic papers from mu... |
+| [stacklok/toolhive](https://github.com/stacklok/toolhive) | 2,383 | Go | ToolHive is an enterprise-grade platform for running and managing Mode... |
 | [AmoyLab/Unla](https://github.com/AmoyLab/Unla) | 2,276 | TypeScript | 🧩 MCP Gateway - A lightweight gateway service that instantly transform... |
 | [chatmcp/mcpso](https://github.com/chatmcp/mcpso) | 2,124 | TypeScript | directory for Awesome MCP Servers |
 | [GongRzhe/Office-PowerPoint-MCP-Server](https://github.com/GongRzhe/Office-PowerPoint-MCP-Server) | 1,863 | Python | A MCP (Model Context Protocol) server for PowerPoint manipulation usin... |
 | [f/mcptools](https://github.com/f/mcptools) | 1,637 | Go | A command-line interface for interacting with MCP (Model Context Proto... |
-| [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) | 1,603 | Python | A Model Context Protocol (MCP) server that provides web search capabil... |
-| [better-auth/better-icons](https://github.com/better-auth/better-icons) | 1,518 | TypeScript | Skill and MCP server for searching and retrieving icons |
+| [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) | 1,602 | Python | A Model Context Protocol (MCP) server that provides web search capabil... |
+| [better-auth/better-icons](https://github.com/better-auth/better-icons) | 1,520 | TypeScript | Skill and MCP server for searching and retrieving icons |
 | [lgazo/drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server) | 1,508 | TypeScript | Draw.io Model Context Protocol (MCP) Server |
-| [designcomputer/mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) | 1,426 | Python | A Model Context Protocol (MCP) server that enables secure interaction ... |
+| [designcomputer/mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) | 1,427 | Python | A Model Context Protocol (MCP) server that enables secure interaction ... |
 | [DaoYiSec/SecSkills](https://github.com/DaoYiSec/SecSkills) | 1,340 | - | 收集整理渗透测试、漏洞扫描、代码审计、CTF、逆向、安全研究 等网络安全相关的 Skills和MCP |
-| [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) | 1,306 | - | A comprehensive collection of Model Context Protocol (MCP) servers |
-| [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) | 1,235 | - | Remote MCP Servers |
-| [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | 1,210 | TypeScript | A Model Context Protocol (MCP) server for interacting with Microsoft 3... |
+| [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) | 1,317 | - | A comprehensive collection of Model Context Protocol (MCP) servers |
+| [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) | 1,238 | - | Remote MCP Servers |
+| [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | 1,214 | TypeScript | A Model Context Protocol (MCP) server for interacting with Microsoft 3... |
 | [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | 1,171 | TypeScript | A Model Context Protocol server to connect to MongoDB databases and Mo... |
 | [negokaz/excel-mcp-server](https://github.com/negokaz/excel-mcp-server) | 1,048 | Go | A Model Context Protocol (MCP) server that reads and writes MS Excel d... |
-| [Dakkshin/after-effects-mcp](https://github.com/Dakkshin/after-effects-mcp) | 1,004 | JavaScript | MCP Server for Adobe After Effects. Enables remote control (compositio... |
+| [Dakkshin/after-effects-mcp](https://github.com/Dakkshin/after-effects-mcp) | 1,010 | JavaScript | MCP Server for Adobe After Effects. Enables remote control (compositio... |
 | [Sam-Hui-dot/mcd-budget-meal](https://github.com/Sam-Hui-dot/mcd-budget-meal) | 998 | HTML | 麦麦预算餐：基于麦当劳 MCP 的真实核价、预算比较与餐品替换 Skill |
 | [neo4j-contrib/mcp-neo4j](https://github.com/neo4j-contrib/mcp-neo4j) | 997 | Python | Neo4j Labs Model Context Protocol servers |
 | [ref-tools/ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) | 989 | TypeScript | Helping coding agents never make mistakes working with public or priva... |
 | [modelcontextprotocol/ruby-sdk](https://github.com/modelcontextprotocol/ruby-sdk) | 976 | Ruby | The official Ruby SDK for the Model Context Protocol servers and clien... |
-| [MobinX/awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list) | 929 | - | A concise list for mcp servers |
-| [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) | 926 | TypeScript | A Model Context Protocol server for connecting Notion to MCP-compatibl... |
+| [MobinX/awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list) | 930 | - | A concise list for mcp servers |
+| [suekou/mcp-notion-server](https://github.com/suekou/mcp-notion-server) | 927 | TypeScript | A Model Context Protocol server for connecting Notion to MCP-compatibl... |
 | [alioshr/memory-bank-mcp](https://github.com/alioshr/memory-bank-mcp) | 924 | TypeScript | A Model Context Protocol (MCP) server implementation for remote memory... |
 | [jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama) | 845 | Python | A text-based user interface (TUI) client for interacting with MCP serv... |
 
@@ -177,9 +177,9 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [grapeot/devin.cursorrules](https://github.com/grapeot/devin.cursorrules) | 5,941 | Python | Magic to turn Cursor/Windsurf as 90% of Devin |
-| [sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) | 3,588 | Python | Curated list of awesome Cursor Rules .mdc files |
-| [kinopeee/cursorrules](https://github.com/kinopeee/cursorrules) | 1,109 | - |  |
+| [grapeot/devin.cursorrules](https://github.com/grapeot/devin.cursorrules) | 5,942 | Python | Magic to turn Cursor/Windsurf as 90% of Devin |
+| [sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) | 3,589 | Python | Curated list of awesome Cursor Rules .mdc files |
+| [kinopeee/cursorrules](https://github.com/kinopeee/cursorrules) | 1,108 | - |  |
 | [Basinmcphase/cursor-ai-works](https://github.com/Basinmcphase/cursor-ai-works) | 449 | - | Cursor AI Works |
 | [matank001/cursor-security-rules](https://github.com/matank001/cursor-security-rules) | 382 | - | This repository contains Cursor Security Rules designed to improve the... |
 | [skindhu/harmony-cursor-rules](https://github.com/skindhu/harmony-cursor-rules) | 104 | Python | 🎯 基于AI技术自动提取华为HarmonyOS官方最佳实践，生成专业的CursorRules规则文件。解决主流AI模型缺乏HarmonyOS... |
@@ -208,34 +208,34 @@
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
 | [PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) | 64,436 | - | ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。 |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,032 | JavaScript | Community-contributed instructions, prompts, and configurations to hel... |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,059 | JavaScript | Community-contributed instructions, prompts, and configurations to hel... |
 | [powerline/powerline](https://github.com/powerline/powerline) | 14,866 | Python | Powerline is a statusline plugin for vim, and provides statuslines and... |
-| [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | 14,000 | TypeScript | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated pro... |
-| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10,457 | - | 🚀 An awesome list of curated Nano Banana pro prompts and examples. You... |
-| [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts) | 9,430 | - | Curated list of chatgpt prompts from the top-rated GPTs in the GPTs St... |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 6,738 | Python | Agent Skill for generating 2D sprite sheets and map, transparent PNG f... |
-| [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) | 5,882 | Python | ⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, pr... |
-| [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) | 5,132 | - | A curation of prompts, plugins & other Fish treasures 🐚💎 |
+| [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | 14,021 | TypeScript | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated pro... |
+| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10,466 | - | 🚀 An awesome list of curated Nano Banana pro prompts and examples. You... |
+| [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts) | 9,439 | - | Curated list of chatgpt prompts from the top-rated GPTs in the GPTs St... |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 6,752 | Python | Agent Skill for generating 2D sprite sheets and map, transparent PNG f... |
+| [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) | 5,889 | Python | ⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, pr... |
+| [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) | 5,133 | - | A curation of prompts, plugins & other Fish treasures 🐚💎 |
 | [serenakeyitan/awesome-notebookLM-prompts](https://github.com/serenakeyitan/awesome-notebookLM-prompts) | 4,851 | - | A curated collection of the strongest NotebookLM slide prompts sourced... |
-| [L1Xu4n/Awesome-ChatGPT-prompts-ZH_CN](https://github.com/L1Xu4n/Awesome-ChatGPT-prompts-ZH_CN) | 3,215 | - | 如何将ChatGPT调教成一只猫娘 |
-| [google-labs-code/jules-awesome-list](https://github.com/google-labs-code/jules-awesome-list) | 3,204 | - | Some awesome prompts for Jules Agent |
+| [L1Xu4n/Awesome-ChatGPT-prompts-ZH_CN](https://github.com/L1Xu4n/Awesome-ChatGPT-prompts-ZH_CN) | 3,217 | - | 如何将ChatGPT调教成一只猫娘 |
+| [google-labs-code/jules-awesome-list](https://github.com/google-labs-code/jules-awesome-list) | 3,205 | - | Some awesome prompts for Jules Agent |
 | [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) | 2,920 | - | The ultimate collection of high-fidelity Seedance 2.0 prompts and Seed... |
-| [Leonxlnx/agentic-ai-prompt-research](https://github.com/Leonxlnx/agentic-ai-prompt-research) | 2,578 | - | Research into how agentic AI coding assistants work — reconstructed pr... |
-| [glidea/banana-prompt-quicker](https://github.com/glidea/banana-prompt-quicker) | 2,404 | JavaScript | 🍌Awesome Prompts; Nano Banana；Banana Pro; Gemini；AI Studio；Prompt Quic... |
+| [Leonxlnx/agentic-ai-prompt-research](https://github.com/Leonxlnx/agentic-ai-prompt-research) | 2,579 | - | Research into how agentic AI coding assistants work — reconstructed pr... |
+| [glidea/banana-prompt-quicker](https://github.com/glidea/banana-prompt-quicker) | 2,403 | JavaScript | 🍌Awesome Prompts; Nano Banana；Banana Pro; Gemini；AI Studio；Prompt Quic... |
 | [ZeroLu/awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image) | 2,313 | - | A curated collection of the best GPT Image 2 prompts and examples. The... |
 | [YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | 2,288 | TypeScript | 🎬 400+ curated Seedance 2.0 video generation prompts — cinematic, anim... |
-| [dongshuyan/Awesome-Prompts](https://github.com/dongshuyan/Awesome-Prompts) | 2,055 | - | 分享一下自创以及打野得到的各种优质prompt |
+| [dongshuyan/Awesome-Prompts](https://github.com/dongshuyan/Awesome-Prompts) | 2,056 | - | 分享一下自创以及打野得到的各种优质prompt |
 | [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex) | 1,432 | - | A claude code skill to delegate prompts to codex |
 | [NeekChaw/awesome-prompt](https://github.com/NeekChaw/awesome-prompt) | 1,362 | GCC Machine Description | 让你一眼惊艳的prompt |
-| [Bhartendu-Kumar/rules_template](https://github.com/Bhartendu-Kumar/rules_template) | 1,054 | - | If using CLINE/RooCode/Cursor/Windsurf Setup these rules. Usable for n... |
-| [lalipa2003-arch/JailbreakHub](https://github.com/lalipa2003-arch/JailbreakHub) | 986 | Roff | A Hub/research area, for jailbreaking LLM's, and breaking their safety... |
+| [Bhartendu-Kumar/rules_template](https://github.com/Bhartendu-Kumar/rules_template) | 1,056 | - | If using CLINE/RooCode/Cursor/Windsurf Setup these rules. Usable for n... |
+| [lalipa2003-arch/JailbreakHub](https://github.com/lalipa2003-arch/JailbreakHub) | 995 | Roff | A Hub/research area, for jailbreaking LLM's, and breaking their safety... |
 | [browser-use/awesome-prompts](https://github.com/browser-use/awesome-prompts) | 967 | - | Table of awesome Browser Use prompts |
 | [ttengwang/Awesome_Prompting_Papers_in_Computer_Vision](https://github.com/ttengwang/Awesome_Prompting_Papers_in_Computer_Vision) | 931 | - | A curated list of prompt-based paper in computer vision and vision-lan... |
 | [xianyu110/awesome-nanobananapro-prompts](https://github.com/xianyu110/awesome-nanobananapro-prompts) | 820 | HTML | Nano Banana Pro 全网最全提示词整理 |
 | [ZeroLu/awesome-gemini-ai](https://github.com/ZeroLu/awesome-gemini-ai) | 810 | - | The ultimate collection of Awesome Gemini Prompts, use cases, and exam... |
 | [Jermic/awesome-aiart-pics-prompts](https://github.com/Jermic/awesome-aiart-pics-prompts) | 644 | - | 🎨 精选 3000+ Gemini Nano Banana Pro 高质量提示词与生成案例 | 涵盖摄影、设计、艺术、营销等多领域 | 双语... |
-| [kesslernity/awesome-microsoft-copilot-prompts](https://github.com/kesslernity/awesome-microsoft-copilot-prompts) | 604 | - | The definitive Microsoft 365 Copilot prompt library for business teams... |
-| [songguoxs/awesome-video-prompts](https://github.com/songguoxs/awesome-video-prompts) | 603 | - | awesome veo3/veo3.1/kling/hailuo video prompts |
+| [kesslernity/awesome-microsoft-copilot-prompts](https://github.com/kesslernity/awesome-microsoft-copilot-prompts) | 605 | - | The definitive Microsoft 365 Copilot prompt library for business teams... |
+| [songguoxs/awesome-video-prompts](https://github.com/songguoxs/awesome-video-prompts) | 604 | - | awesome veo3/veo3.1/kling/hailuo video prompts |
 | [ImgEdify/Awesome-GPT4o-Image-Prompts](https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts) | 587 | HTML | 📚 GPT4o Prompts Dictionary | Curated Collection of AI Image Generation... |
 | [YouMind-OpenLab/awesome-gemini-3-prompts](https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts) | 530 | TypeScript | ♊ 50+ selected Gemini prompts with images, multilingual support, and i... |
 | [JindongGu/Awesome-Prompting-on-Vision-Language-Model](https://github.com/JindongGu/Awesome-Prompting-on-Vision-Language-Model) | 512 | - | This repo lists relevant papers summarized in our survey paper:  A Sys... |
@@ -244,8 +244,8 @@
 | [DEEP-JLU/Awesome-Graph-Engineering](https://github.com/DEEP-JLU/Awesome-Graph-Engineering) | 441 | - | A Survey on Ontology Engineering, Graph Engineering, Loop Engineering,... |
 | [fujc683/seedance-2-5-flash-camera-movements](https://github.com/fujc683/seedance-2-5-flash-camera-movements) | 434 | - | 12 camera moves for text-to-video, with copy-paste prompt phrases. |
 | [WxxShirley/Awesome-Graph-Prompt](https://github.com/WxxShirley/Awesome-Graph-Prompt) | 424 | - | Awesome Papers About Performing Prompting On Graphs |
-| [TripoGrowthLab/awesome-astra-prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) | 416 | JavaScript | Curated GPT-6 Astra prompts and 3D examples for games, Blender scenes ... |
-| [DexZane/awesome-web-prompts](https://github.com/DexZane/awesome-web-prompts) | 392 | - | A curated collection of AI prompts behind stunning, creative websites |
+| [TripoGrowthLab/awesome-astra-prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) | 417 | JavaScript | Curated GPT-6 Astra prompts and 3D examples for games, Blender scenes ... |
+| [DexZane/awesome-web-prompts](https://github.com/DexZane/awesome-web-prompts) | 393 | - | A curated collection of AI prompts behind stunning, creative websites |
 | [fujc683/awesome-seedance-2-5-flash-prompts](https://github.com/fujc683/awesome-seedance-2-5-flash-prompts) | 392 | - | 140 curated Seedance 2.5 Flash video prompts with preview frames, grou... |
 
 ---
@@ -254,46 +254,46 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,502 | TypeScript | A cross-platform desktop All-in-One assistant tool for Claude Code, Co... |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 78,781 | Python | Use claude-code for free in the terminal, VSCode extension or via disc... |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,670 | TypeScript | A cross-platform desktop All-in-One assistant tool for Claude Code, Co... |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 78,922 | Python | Use claude-code for free in the terminal, VSCode extension or via disc... |
 | [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | 75,355 | - | List of Computer Science courses with video lectures. |
-| [cline/cline](https://github.com/cline/cline) | 72,178 | TypeScript | Autonomous coding agent right in your IDE, capable of creating/editing... |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 66,033 | - | Claude Code skill to stop it from burying the answer. ADHD-friendly ou... |
-| [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | 64,061 | JavaScript | A light-weight and powerful meta-prompting, context engineering and sp... |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,349 | TypeScript | Chrome DevTools for coding agents |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 55,188 | Rust | the runtime your coding agents live on |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,338 | Python | Installable GitHub library of 1,935+ agentic skills for Claude Code, C... |
-| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,913 | C | Local code intelligence for developers and AI agents. Connect code, do... |
+| [cline/cline](https://github.com/cline/cline) | 72,195 | TypeScript | Autonomous coding agent right in your IDE, capable of creating/editing... |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 66,155 | - | Claude Code skill to stop it from burying the answer. ADHD-friendly ou... |
+| [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | 64,048 | JavaScript | A light-weight and powerful meta-prompting, context engineering and sp... |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,451 | TypeScript | Chrome DevTools for coding agents |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 55,251 | Rust | the runtime your coding agents live on |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,377 | Python | Installable GitHub library of 1,935+ agentic skills for Claude Code, C... |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,940 | C | Local code intelligence for developers and AI agents. Connect code, do... |
 | [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) | 47,170 | TypeScript | GitNexus: The Zero-Server Code Intelligence Engine -       GitNexus is... |
 | [slidevjs/slidev](https://github.com/slidevjs/slidev) | 44,558 | TypeScript | Presentation Slides for Developers |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,490 | Python | 🦔 PostHog is an all-in-one developer platform for building successful ... |
-| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,379 | JavaScript | ToolJet is the open-source foundation of ToolJet AI - the AI-native pl... |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,515 | Python | 🦔 PostHog is an all-in-one developer platform for building successful ... |
+| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,383 | JavaScript | ToolJet is the open-source foundation of ToolJet AI - the AI-native pl... |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 38,231 | TypeScript | 🎥      Make videos programmatically with React |
-| [continuedev/continue](https://github.com/continuedev/continue) | 36,656 | TypeScript | open-source coding agent |
-| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 35,990 | TypeScript | DeepSeek-native AI coding agent for your terminal. Engineered around p... |
-| [vercel/turborepo](https://github.com/vercel/turborepo) | 31,465 | Rust | The build system for coding agents. |
-| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 29,905 | TypeScript | A format specification for describing a visual identity to coding agen... |
-| [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | 28,279 | TypeScript | Kilo is the all-in-one agentic engineering platform. Build, ship, and ... |
-| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27,819 | TypeScript | Orchestrate coding agents remotely from your phone, desktop and CLI |
-| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | 25,123 | Python | The official Python SDK for Model Context Protocol servers and clients |
-| [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23,791 | Dockerfile | Self-Hosting Guide. Learn all about  locally hosting (on premises & pr... |
-| [conwnet/github1s](https://github.com/conwnet/github1s) | 23,314 | TypeScript | One second to read GitHub code with VS Code. |
-| [eclipse-theia/theia](https://github.com/eclipse-theia/theia) | 21,821 | TypeScript | Eclipse Theia is an open-source platform for building custom IDEs and ... |
+| [continuedev/continue](https://github.com/continuedev/continue) | 36,660 | TypeScript | open-source coding agent |
+| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 35,980 | TypeScript | DeepSeek-native AI coding agent for your terminal. Engineered around p... |
+| [vercel/turborepo](https://github.com/vercel/turborepo) | 31,468 | Rust | The build system for coding agents. |
+| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 29,927 | TypeScript | A format specification for describing a visual identity to coding agen... |
+| [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | 28,289 | TypeScript | Kilo is the all-in-one agentic engineering platform. Build, ship, and ... |
+| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27,896 | TypeScript | Orchestrate coding agents remotely from your phone, desktop and CLI |
+| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | 25,133 | Python | The official Python SDK for Model Context Protocol servers and clients |
+| [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23,797 | Dockerfile | Self-Hosting Guide. Learn all about  locally hosting (on premises & pr... |
+| [conwnet/github1s](https://github.com/conwnet/github1s) | 23,315 | TypeScript | One second to read GitHub code with VS Code. |
+| [eclipse-theia/theia](https://github.com/eclipse-theia/theia) | 21,823 | TypeScript | Eclipse Theia is an open-source platform for building custom IDEs and ... |
 | [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) | 20,014 | C++ | High-performance AI pipeline engine with a C++ core and 50+ Python-ext... |
-| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 18,513 | Python | A comprehensive collection of Agent Skills for context engineering, mu... |
+| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 18,516 | Python | A comprehensive collection of Agent Skills for context engineering, mu... |
 | [tradecatlabs/vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) | 17,752 | Python | Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南 |
-| [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17,355 | TypeScript | Paradev (formerly Superset) is an agentic IDE to orchestrate 100+ codi... |
+| [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17,372 | TypeScript | Paradev (formerly Superset) is an agentic IDE to orchestrate 100+ codi... |
 | [cvat-ai/cvat](https://github.com/cvat-ai/cvat) | 16,861 | Python | Computer Vision Annotation Tool (CVAT) is a leading platform for build... |
-| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15,938 | Go | Open source AI coding agent. Designed for large projects and real worl... |
+| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15,940 | Go | Open source AI coding agent. Designed for large projects and real worl... |
 | [ryoppippi/ccusage](https://github.com/ryoppippi/ccusage) | 15,893 | TypeScript | A CLI tool for analyzing Claude Code/Codex CLI usage from local JSONL ... |
-| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15,752 | Go | Run and supervise teams of coding agents from planning to merge. Any h... |
+| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15,783 | Go | Run and supervise teams of coding agents from planning to merge. Any h... |
 | [superset-sh/superset](https://github.com/superset-sh/superset) | 15,540 | TypeScript | IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on... |
 | [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 14,924 | Python | A collection of projects designed to help developers quickly get start... |
-| [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | 13,901 | TypeScript | The official TypeScript SDK for Model Context Protocol servers and cli... |
-| [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) | 13,770 | TypeScript | 🚀 Beautiful highly customizable statusline for Claude Code CLI with po... |
-| [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | 12,595 | Jupyter Notebook | NVIDIA Cosmos is an open platform of world models, datasets, and tools... |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 12,078 | TypeScript | See where your AI coding tokens go. Interactive TUI dashboard for Clau... |
-| [github/copilot-cli](https://github.com/github/copilot-cli) | 11,561 | Shell | GitHub Copilot CLI brings the power of Copilot coding agent directly t... |
+| [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | 13,902 | TypeScript | The official TypeScript SDK for Model Context Protocol servers and cli... |
+| [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) | 13,775 | TypeScript | 🚀 Beautiful highly customizable statusline for Claude Code CLI with po... |
+| [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | 12,599 | Jupyter Notebook | NVIDIA Cosmos is an open platform of world models, datasets, and tools... |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 12,083 | TypeScript | See where your AI coding tokens go. Interactive TUI dashboard for Clau... |
+| [github/copilot-cli](https://github.com/github/copilot-cli) | 11,560 | Shell | GitHub Copilot CLI brings the power of Copilot coding agent directly t... |
 
 ---
 
@@ -303,19 +303,19 @@
 |------|---:|:----:|------|
 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 441,494 | - | 😎 Awesome lists about all kinds of interesting topics |
 | [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts) | 66,263 | JavaScript | 📜 33 JavaScript concepts every developer should know. |
-| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 41,018 | TypeScript | Clone any website with one command using AI coding agents |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 34,308 | - | Create beautiful slides on the web using Claude's frontend skills |
-| [InsForge/InsForge](https://github.com/InsForge/InsForge) | 13,382 | TypeScript | The backend built for agentic development. AI-native Supabase alternat... |
-| [formkit/formkit](https://github.com/formkit/formkit) | 4,790 | TypeScript | The form framework for coding agents |
+| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 41,041 | TypeScript | Clone any website with one command using AI coding agents |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 34,354 | - | Create beautiful slides on the web using Claude's frontend skills |
+| [InsForge/InsForge](https://github.com/InsForge/InsForge) | 13,384 | TypeScript | The backend built for agentic development. AI-native Supabase alternat... |
+| [formkit/formkit](https://github.com/formkit/formkit) | 4,791 | TypeScript | The form framework for coding agents |
 | [callstack/agent-device](https://github.com/callstack/agent-device) | 4,182 | TypeScript | Mobile app automation and verification for AI coding agents. CLI, MCP ... |
-| [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | 3,278 | TypeScript | A secure REST API and Model Context Protocol (MCP) server for your vau... |
+| [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | 3,283 | TypeScript | A secure REST API and Model Context Protocol (MCP) server for your vau... |
 | [datopian/portaljs](https://github.com/datopian/portaljs) | 2,375 | TypeScript | 🌀 AI-native framework for building data portals. Scaffold a full porta... |
 | [TommyLemon/APIAuto](https://github.com/TommyLemon/APIAuto) | 2,221 | JavaScript | ☔ 敏捷开发最强大易用的接口工具，机器学习零代码测试与 AI 问答、生成代码与静态检查、生成文档与光标悬浮注释，腾讯、华为、SHEIN、传音... |
 | [awesome-skills/code-review-skill](https://github.com/awesome-skills/code-review-skill) | 2,169 | HTML | A comprehensive code review skill for Claude Code, covering React 19, ... |
 | [aklivity/zilla](https://github.com/aklivity/zilla) | 1,669 | Java | 🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs... |
 | [rapid7/hackazon](https://github.com/rapid7/hackazon) | 1,019 | HTML | A modern vulnerable web app |
 | [ythx-101/x-tweet-fetcher](https://github.com/ythx-101/x-tweet-fetcher) | 1,003 | Python | 🦞 Fetch tweets and replies from X/Twitter without login or API keys. O... |
-| [TickDB/tickdb-unified-realtime-marketdata-api](https://github.com/TickDB/tickdb-unified-realtime-marketdata-api) | 965 | Python | TickDB: AI-native real time stock API and market data API for US stock... |
+| [TickDB/tickdb-unified-realtime-marketdata-api](https://github.com/TickDB/tickdb-unified-realtime-marketdata-api) | 969 | Python | TickDB: AI-native real time stock API and market data API for US stock... |
 | [stamparm/DSVW](https://github.com/stamparm/DSVW) | 857 | Python | Damn Small Vulnerable Web |
 | [AgnosticUI/agnosticui](https://github.com/AgnosticUI/agnosticui) | 835 | TypeScript | AgnosticUI Local (v2) is a CLI-based UI component library that copies ... |
 | [angular/web-codegen-scorer](https://github.com/angular/web-codegen-scorer) | 772 | TypeScript | Web Codegen Scorer is a tool for evaluating the quality of web code ge... |
@@ -348,13 +348,13 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [labring/sealos](https://github.com/labring/sealos) | 18,432 | TypeScript | Deploy real projects from GitHub or your AI coding agent, then keep th... |
+| [labring/sealos](https://github.com/labring/sealos) | 18,430 | TypeScript | Deploy real projects from GitHub or your AI coding agent, then keep th... |
 | [infracost/infracost](https://github.com/infracost/infracost) | 12,646 | Go | Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 ... |
 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | 7,497 | PowerShell | game of active directory |
-| [iflytek/skillhub](https://github.com/iflytek/skillhub) | 5,569 | Java | Self-hosted, open-source agent skill registry for enterprises. Publish... |
+| [iflytek/skillhub](https://github.com/iflytek/skillhub) | 5,562 | Java | Self-hosted, open-source agent skill registry for enterprises. Publish... |
 | [Xiangyu-CAS/xiaohongshu-ops-skill](https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill) | 2,688 | - | 把Openclaw 变成小红书运营助手，帮你分析、选题、创作、复盘、复刻，甚至全面托管 |
 | [antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) | 2,275 | - | The Claude Agent Skill for Terraform and OpenTofu - testing, modules, ... |
-| [microsoft/azure-skills](https://github.com/microsoft/azure-skills) | 1,706 | - | Official agent plugin providing skills and MCP server configurations f... |
+| [microsoft/azure-skills](https://github.com/microsoft/azure-skills) | 1,709 | - | Official agent plugin providing skills and MCP server configurations f... |
 | [patrickchugh/terravision](https://github.com/patrickchugh/terravision) | 1,641 | Python | Professional cloud architecture diagrams with official AWS, Azure and ... |
 | [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) | 1,178 | Shell | Agent-ready DevOps, security, infrastructure, and compliance knowledge... |
 | [ine-labs/AzureGoat](https://github.com/ine-labs/AzureGoat) | 917 | Python | AzureGoat : A Damn Vulnerable Azure Infrastructure |
@@ -390,46 +390,46 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 84,432 | JavaScript | A coding-agent skill for multi-phase security audits with independentl... |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 85,825 | JavaScript | A coding-agent skill for multi-phase security audits with independentl... |
 | [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | 75,610 | Python | A list of useful payloads and bypass for Web Application Security and ... |
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46,100 | Shell | Reverse Engineering / Authorized Penetration Testing / Security Resear... |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 37,483 | Python | A Claude Code skill bundle for bug hunting and external red-team work ... |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46,131 | Shell | Reverse Engineering / Authorized Penetration Testing / Security Resear... |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 37,720 | Python | A Claude Code skill bundle for bug hunting and external red-team work ... |
 | [digininja/DVWA](https://github.com/digininja/DVWA) | 12,657 | PHP | Damn Vulnerable Web Application (DVWA) |
-| [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) | 8,711 | TypeScript | Deepsec is a security harness for finding vulnerabilities in your code... |
+| [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) | 8,713 | TypeScript | Deepsec is a security harness for finding vulnerabilities in your code... |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | 7,713 | Python | Trail of Bits Claude Code skills for security research, vulnerability ... |
-| [infobyte/faraday](https://github.com/infobyte/faraday) | 7,047 | Python | Open-source and AI-powered cybersecurity tools for offensive security,... |
+| [infobyte/faraday](https://github.com/infobyte/faraday) | 7,049 | Python | Open-source and AI-powered cybersecurity tools for offensive security,... |
 | [S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | 6,501 | - | A cheat sheet that contains common enumeration and attack methods for ... |
 | [RPISEC/MBE](https://github.com/RPISEC/MBE) | 5,937 | C | Course materials for Modern Binary Exploitation by RPISEC |
 | [rapid7/metasploitable3](https://github.com/rapid7/metasploitable3) | 5,457 | HTML | Metasploitable3 is a VM that is built from the ground up with a large ... |
 | [Ed1s0nZ/CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) | 5,066 | Go | CyberStrikeAI is an AI-native security testing platform built in Go. I... |
-| [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | 4,513 | Python | Set of tools to assess and improve LLM security. |
+| [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | 4,517 | Python | Set of tools to assess and improve LLM security. |
 | [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty) | 4,384 | Python | Claude Code skill for AI-assisted bug bounty hunting — recon, IDOR, XS... |
 | [alexandreborges/malwoverview](https://github.com/alexandreborges/malwoverview) | 4,162 | Python | Malwoverview is a first response tool for threat hunting across VirusT... |
 | [RPISEC/Malware](https://github.com/RPISEC/Malware) | 4,002 | - | Course materials for Malware Analysis by RPISEC |
 | [kite-org/kite](https://github.com/kite-org/kite) | 3,139 | TypeScript | 🪁 A lightweight, modern Kubernetes dashboard that unifies multi-cluste... |
-| [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) | 2,693 | JavaScript | Open-source, self-hosted AI vulnerability research tool that orchestra... |
-| [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | 2,539 | Shell | Turn Claude Code into your offensive security research assistant. Spec... |
+| [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) | 2,695 | JavaScript | Open-source, self-hosted AI vulnerability research tool that orchestra... |
+| [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | 2,542 | Shell | Turn Claude Code into your offensive security research assistant. Spec... |
 | [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | 1,921 | TypeScript | AI-powered offensive security agent with 7,300+ actionable security sk... |
-| [tmylla/Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) | 1,803 | - | An overview of LLMs for cybersecurity. |
+| [tmylla/Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) | 1,802 | - | An overview of LLMs for cybersecurity. |
 | [s4n7h0/xvwa](https://github.com/s4n7h0/xvwa) | 1,744 | PHP | XVWA is a badly coded web application written in PHP/MySQL that helps ... |
 | [0xSteph/pentest-ai](https://github.com/0xSteph/pentest-ai) | 1,585 | - | Turn Claude Code into your offensive security research assistant. Spec... |
 | [wgpsec/AboutSecurity](https://github.com/wgpsec/AboutSecurity) | 1,500 | Python | Everything for pentest. | 渗透测试知识库，以 AI Agent 可执行的格式沉淀安全方法论。 |
-| [uphiago/recon-skills](https://github.com/uphiago/recon-skills) | 1,488 | Python | Recon & pentest skill pack. CORS, XSS, SQLi, SSRF, RCE, WordPress, MCP... |
-| [raroque/vibe-security-skill](https://github.com/raroque/vibe-security-skill) | 1,285 | - | Agent skill that audits vibe-coded apps for common security vulnerabil... |
-| [failsafe-security/artex](https://github.com/failsafe-security/artex) | 1,203 | Go | Autonomous multi-agent AI pentester that proves real exploits — the le... |
+| [uphiago/recon-skills](https://github.com/uphiago/recon-skills) | 1,491 | Python | Recon & pentest skill pack. CORS, XSS, SQLi, SSRF, RCE, WordPress, MCP... |
+| [raroque/vibe-security-skill](https://github.com/raroque/vibe-security-skill) | 1,286 | - | Agent skill that audits vibe-coded apps for common security vulnerabil... |
+| [failsafe-security/artex](https://github.com/failsafe-security/artex) | 1,217 | Go | Autonomous multi-agent AI pentester that proves real exploits — the le... |
 | [kenryu42/claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) | 1,153 | TypeScript | A Claude Code plugin that acts as a safety net, catching destructive g... |
 | [prompt-security/clawsec](https://github.com/prompt-security/clawsec) | 1,142 | JavaScript | A complete security skill suite for OpenClaw's and NanoClaw agents (an... |
-| [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) | 1,091 | Python | Enterprise-ready MCP Gateway & Registry that centralizes AI developmen... |
+| [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) | 1,093 | Python | Enterprise-ready MCP Gateway & Registry that centralizes AI developmen... |
 | [payatu/diva-android](https://github.com/payatu/diva-android) | 1,090 | Java | DIVA Android - Damn Insecure and vulnerable App for Android |
-| [yv1ing/Z3r0](https://github.com/yv1ing/Z3r0) | 1,018 | Python | AI-native red-team workbench for authorized penetration testing and vu... |
+| [yv1ing/Z3r0](https://github.com/yv1ing/Z3r0) | 1,019 | Python | AI-native red-team workbench for authorized penetration testing and vu... |
 | [Aethena-Lab/Z3r0](https://github.com/Aethena-Lab/Z3r0) | 992 | Python | AI-native red-team workbench for authorized penetration testing and vu... |
 | [FuzzingLabs/fuzzforge_ai](https://github.com/FuzzingLabs/fuzzforge_ai) | 779 | Python | AI-powered workflow automation and AI Agents platform for AppSec, Fuzz... |
 | [BrownFineSecurity/iothackbot](https://github.com/BrownFineSecurity/iothackbot) | 765 | Python | IoT HackBot: A collection of Claude Skills and custom tooling for hybr... |
-| [Yeti-791/Awesome-Offensive-AI-Agentic-Landscape](https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape) | 562 | - | This document curates open-source projects, academic papers, capabilit... |
+| [Yeti-791/Awesome-Offensive-AI-Agentic-Landscape](https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape) | 566 | - | This document curates open-source projects, academic papers, capabilit... |
 | [cr0hn/vulnerable-node](https://github.com/cr0hn/vulnerable-node) | 484 | JavaScript | A very vulnerable web site written in NodeJS with the purpose of have ... |
 | [Vyntral/god-eye](https://github.com/Vyntral/god-eye) | 470 | Go | AI-powered subdomain enumeration tool with local LLM analysis via Olla... |
 | [ParetoSecurity/pareto-mac](https://github.com/ParetoSecurity/pareto-mac) | 429 | Swift | Automatically audit your Mac for basic security hygiene. |
-| [Eyadkelleh/awesome-skills-security](https://github.com/Eyadkelleh/awesome-skills-security) | 420 | PHP | Security testing toolkit for AI Agent: curated SecLists wordlists, inj... |
+| [Eyadkelleh/awesome-skills-security](https://github.com/Eyadkelleh/awesome-skills-security) | 421 | PHP | Security testing toolkit for AI Agent: curated SecLists wordlists, inj... |
 
 ---
 
@@ -442,13 +442,13 @@
 | [Audi-1/sqli-labs](https://github.com/Audi-1/sqli-labs) | 5,724 | PHP | SQLI labs to test error based, Blind boolean based, Time based. |
 | [liam-hq/liam](https://github.com/liam-hq/liam) | 4,713 | TypeScript | Automatically generates beautiful and easy-to-read ER diagrams from yo... |
 | [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) | 3,407 | Python | GDM Science Skills to speed up agentic scientific workflows with bette... |
-| [rilldata/rill](https://github.com/rilldata/rill) | 3,026 | Go | The fastest business intelligence tool for humans and agents. |
-| [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) | 2,239 | JavaScript | A Model Context Protocol server that provides read-only access to MySQ... |
+| [rilldata/rill](https://github.com/rilldata/rill) | 3,028 | Go | The fastest business intelligence tool for humans and agents. |
+| [benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) | 2,240 | JavaScript | A Model Context Protocol server that provides read-only access to MySQ... |
 | [julien040/anyquery](https://github.com/julien040/anyquery) | 1,797 | Go | One SQL interface for 60+ tools (e.g., GitHub, Notion, Airtable). Plug... |
 | [Toyhom/Chinese-medical-dialogue-data](https://github.com/Toyhom/Chinese-medical-dialogue-data) | 1,646 | Python | Chinese medical dialogue data 中文医疗对话数据集 |
 | [antvis/AVA](https://github.com/antvis/AVA) | 1,610 | TypeScript | 👾 AI-native Visual Analytics framework build for agents. |
 | [hashintel/hash](https://github.com/hashintel/hash) | 1,424 | Rust | 🚀  The open-source, multi-tenant platform for self-building knowledge ... |
-| [DEEP-PolyU/Awesome-LLM-based-Text2SQL](https://github.com/DEEP-PolyU/Awesome-LLM-based-Text2SQL) | 1,383 | - | [TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based ... |
+| [DEEP-PolyU/Awesome-LLM-based-Text2SQL](https://github.com/DEEP-PolyU/Awesome-LLM-based-Text2SQL) | 1,384 | - | [TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based ... |
 | [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) | 1,145 | Rust | Open-source self-hosted ETL and ELT tool on DuckDB. Low-code visual da... |
 | [AltimateAI/altimate-code](https://github.com/AltimateAI/altimate-code) | 824 | TypeScript | Open-source agentic data engineering harness for dbt, SQL, and cloud w... |
 | [HKUSTDial/awesome-data-agents](https://github.com/HKUSTDial/awesome-data-agents) | 811 | Python | Continuously updated paper list on advancements in Data Agents. Compan... |
@@ -478,10 +478,10 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 20,337 | TypeScript | The Apify MCP server enables your AI agents to extract data from socia... |
-| [refly-ai/refly](https://github.com/refly-ai/refly) | 7,582 | TypeScript | The first open-source agent skills builder. Define skills by vibe work... |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 20,453 | TypeScript | The Apify MCP server enables your AI agents to extract data from socia... |
+| [refly-ai/refly](https://github.com/refly-ai/refly) | 7,579 | TypeScript | The first open-source agent skills builder. Define skills by vibe work... |
 | [openclaw/skills](https://github.com/openclaw/skills) | 4,465 | Python | All versions of all skills that are on clawdhub.com archived |
-| [quemsah/awesome-claude-plugins](https://github.com/quemsah/awesome-claude-plugins) | 1,783 | TypeScript | Automated collection of Claude Code plugin adoption metrics across Git... |
+| [quemsah/awesome-claude-plugins](https://github.com/quemsah/awesome-claude-plugins) | 1,790 | TypeScript | Automated collection of Claude Code plugin adoption metrics across Git... |
 | [clawdbot/skills](https://github.com/openclaw/skills) | 1,675 | Python | All versions of all skills that are on clawdhub.com archived |
 | [openclaw/lobster](https://github.com/openclaw/lobster) | 1,282 | TypeScript | Lobster is a Openclaw-native workflow shell: a typed, local-first “mac... |
 | [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | 563 | Python | Office document creation and editing skills for Claude Code - PPTX, DO... |
@@ -507,35 +507,35 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 162,388 | Python | An AI SKILL that provide design intelligence for building professional... |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 138,964 | HTML | Collection of DESIGN.md files that capture design systems from popular... |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 64,638 | - | Skills for Design Engineers. |
-| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 31,211 | HTML | A Claude Code Skill that turns prompts into horizontal-swipe magazine-... |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 162,803 | Python | An AI SKILL that provide design intelligence for building professional... |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 139,405 | HTML | Collection of DESIGN.md files that capture design systems from popular... |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 64,859 | - | Skills for Design Engineers. |
+| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 31,239 | HTML | A Claude Code Skill that turns prompts into horizontal-swipe magazine-... |
 | [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips) | 29,886 | - | ⚡️ A collection of tips to help take your CSS skills pro 🦾 |
-| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | 28,270 | TypeScript | The Developer Tool for Designers • An Open-Source AI-First Design tool... |
-| [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 7,709 | JavaScript | Cross-platform UI/UX design reviewer based on Apple HIG. Works with Fl... |
-| [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | 6,951 | JavaScript | It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,0... |
-| [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 6,830 | HTML | Collection of the most essential transitions for web apps, skill for a... |
+| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | 28,279 | TypeScript | The Developer Tool for Designers • An Open-Source AI-First Design tool... |
+| [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 7,872 | JavaScript | Cross-platform UI/UX design reviewer based on Apple HIG. Works with Fl... |
+| [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | 6,968 | JavaScript | It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,0... |
+| [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 6,842 | HTML | Collection of the most essential transitions for web apps, skill for a... |
 | [Dammyjay93/interface-design](https://github.com/Dammyjay93/interface-design) | 6,096 | Shell | Design engineering for Claude Code. Craft, memory, and enforcement for... |
 | [yang0/handraw-style](https://github.com/yang0/handraw-style) | 5,747 | HTML | 手绘风格编号画廊与双语提示词 Skill |
-| [VoltAgent/awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) | 4,835 | - | Awesome Claude Design: 68 ready-to-use design system inspirations in D... |
-| [xikhar/papercraft](https://github.com/xikhar/papercraft) | 4,389 | JavaScript | Agent skill to build games, interactive scenes, web pages and animatio... |
+| [VoltAgent/awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) | 4,842 | - | Awesome Claude Design: 68 ready-to-use design system inspirations in D... |
+| [xikhar/papercraft](https://github.com/xikhar/papercraft) | 4,466 | JavaScript | Agent skill to build games, interactive scenes, web pages and animatio... |
 | [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | 4,117 | JavaScript | Extract any website's complete design system with one command. DTCG to... |
 | [standardagents/arrow-js](https://github.com/standardagents/arrow-js) | 3,714 | TypeScript | The first UI framework for the agentic era — tiny, performant, with WA... |
-| [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) | 3,303 | JavaScript | Turn Claude into a senior design architect: DTCG tokens, 52 components... |
-| [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) | 3,264 | JavaScript | Chrome extension to extract styles from any website and generate DESIG... |
-| [dominikmartn/nothing-design-skill](https://github.com/dominikmartn/nothing-design-skill) | 2,934 | - | A Claude Code skill for generating UI in the Nothing design language. ... |
+| [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) | 3,305 | JavaScript | Turn Claude into a senior design architect: DTCG tokens, 52 components... |
+| [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) | 3,265 | JavaScript | Chrome extension to extract styles from any website and generate DESIG... |
+| [dominikmartn/nothing-design-skill](https://github.com/dominikmartn/nothing-design-skill) | 2,933 | - | A Claude Code skill for generating UI in the Nothing design language. ... |
 | [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) | 2,637 | - | Designer Skills Collection: agentic skills, commands, and plugins for ... |
-| [itmeo/webgradients](https://github.com/itmeo/webgradients) | 2,508 | CSS | 180 free CSS3, Figma, Sketch & PSD gradients — plus a JSON dataset for... |
+| [itmeo/webgradients](https://github.com/itmeo/webgradients) | 2,507 | CSS | 180 free CSS3, Figma, Sketch & PSD gradients — plus a JSON dataset for... |
 | [yetone/native-feel-skill](https://github.com/yetone/native-feel-skill) | 1,839 | - | An Agent Skill for designing cross-platform desktop apps that feel nat... |
 | [inkline/inkline](https://github.com/inkline/inkline) | 1,439 | TypeScript | Inkline is the intuitive UI Components library that gives you a develo... |
 | [hamen/material-3-skill](https://github.com/hamen/material-3-skill) | 1,342 | - | Material Design 3 skill for Claude Code — 30+ components, design token... |
 | [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) | 1,228 | - | A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts,... |
-| [bitjaru/styleseed](https://github.com/bitjaru/styleseed) | 1,092 | TypeScript | Claude Code & Cursor design system. Stop generating ugly AI UI. 69 des... |
+| [bitjaru/styleseed](https://github.com/bitjaru/styleseed) | 1,095 | TypeScript | Claude Code & Cursor design system. Stop generating ugly AI UI. 69 des... |
 | [AThevon/genjutsu](https://github.com/AThevon/genjutsu) | 983 | JavaScript | Creative coding skills for Claude Code, claude.ai and Cowork. Motion, ... |
-| [carmahhawwari/ui-design-brain](https://github.com/carmahhawwari/ui-design-brain) | 919 | - | A Cursor skill that gives AI agents real UI component knowledge — best... |
-| [arla6ka/design.how](https://github.com/arla6ka/design.how) | 674 | TypeScript | Design systems, skills and visuals for coding agents |
-| [kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design) | 667 | HTML | Give your AI coding agent a design system. One command installs 221 ha... |
+| [carmahhawwari/ui-design-brain](https://github.com/carmahhawwari/ui-design-brain) | 920 | - | A Cursor skill that gives AI agents real UI component knowledge — best... |
+| [arla6ka/design.how](https://github.com/arla6ka/design.how) | 676 | TypeScript | Design systems, skills and visuals for coding agents |
+| [kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design) | 668 | HTML | Give your AI coding agent a design system. One command installs 221 ha... |
 | [badass-courses/course-builder](https://github.com/badass-courses/course-builder) | 637 | TypeScript | 🍄 platform for building Badass Courses |
 | [gridaco/assistant](https://github.com/gridaco/assistant) | 618 | TypeScript | 🤖  Bring your Figma design & development pipeline to the next level - ... |
 | [athemeroy/awesome-opus-5-5-videos](https://github.com/athemeroy/awesome-opus-5-5-videos) | 387 | - | Source-linked guide to 1,000+ videos people made with Claude Opus 5.5:... |
@@ -554,10 +554,10 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) | 3,162 | Python | A collection of Awesome Finance Agent Skills for free and easy to star... |
+| [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) | 3,163 | Python | A collection of Awesome Finance Agent Skills for free and easy to star... |
 | [Novals83/5min-btc-polymarket](https://github.com/Novals83/5min-btc-polymarket) | 1,323 | Python | OpenClaw skill for BTC 5-minute Polymarket momentum trading with confi... |
 | [himself65/finance-skills](https://github.com/himself65/finance-skills) | 717 | - | A collection of agent skills for financial analysis and trading. |
-| [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) | 624 | Python | 67 trading, DeFi, and quantitative finance Agent Skills. Works with Cl... |
+| [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) | 626 | Python | 67 trading, DeFi, and quantitative finance Agent Skills. Works with Cl... |
 | [xpaysh/awesome-x402](https://github.com/xpaysh/awesome-x402) | 312 | - | 🚀 Curated list of x402 resources: HTTP 402 Payment Required protocol f... |
 | [BlockRunAI/awesome-finance-mcp](https://github.com/BlockRunAI/awesome-finance-mcp) | 274 | - | A curated list of MCP servers for AI finance agents |
 | [Rohit24567/HyperLiquid-Claw](https://github.com/Rohit24567/HyperLiquid-Claw) | 145 | Rust | Trade smarter, not harder. Hyperliquid Claw gives your AI assistant fu... |
@@ -569,12 +569,12 @@
 
 | 项目 | ⭐ | 语言 | 描述 |
 |------|---:|:----:|------|
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 17,804 | TypeScript |  |
-| [huggingface/skills](https://github.com/huggingface/skills) | 11,494 | Python |  |
-| [openclaw/clawhub](https://github.com/openclaw/clawhub) | 9,582 | TypeScript | Skill Directory for OpenClaw |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 17,872 | TypeScript |  |
+| [huggingface/skills](https://github.com/huggingface/skills) | 11,497 | Python |  |
+| [openclaw/clawhub](https://github.com/openclaw/clawhub) | 9,583 | TypeScript | Skill Directory for OpenClaw |
 | [vudovn/antigravity-kit](https://github.com/vudovn/antigravity-kit) | 5,445 | TypeScript |  |
-| [tmstack/awesome-persona-skills](https://github.com/tmstack/awesome-persona-skills) | 4,787 | - | 同事.skill、老板.skill、前任.skill、自己.skill、永生.skill、女娲.skill…… |
-| [white0dew/XiaohongshuSkills](https://github.com/white0dew/XiaohongshuSkills) | 3,663 | Python | 支持小红书自动发布、自动评论、自动检索的 Skill。支持 OpenClaw、Codex、CC 等 |
+| [tmstack/awesome-persona-skills](https://github.com/tmstack/awesome-persona-skills) | 4,793 | - | 同事.skill、老板.skill、前任.skill、自己.skill、永生.skill、女娲.skill…… |
+| [white0dew/XiaohongshuSkills](https://github.com/white0dew/XiaohongshuSkills) | 3,666 | Python | 支持小红书自动发布、自动评论、自动检索的 Skill。支持 OpenClaw、Codex、CC 等 |
 | [Kent0n-Li/ChatDoctor](https://github.com/Kent0n-Li/ChatDoctor) | 3,634 | Python |  |
 | [Dimillian/Skills](https://github.com/Dimillian/Skills) | 2,342 | Shell | My Codex Skills |
 | [sahil280114/codealpaca](https://github.com/sahil280114/codealpaca) | 1,505 | Python |  |
@@ -590,7 +590,7 @@
 | [vercel-labs/next-skills](https://github.com/vercel-labs/next-skills) | 664 | - |  |
 | [JavierOlmedo/shodan-filters](https://github.com/JavierOlmedo/shodan-filters) | 582 | - | A list of shodan filters |
 | [google-research/distilling-step-by-step](https://github.com/google-research/distilling-step-by-step) | 580 | Python |  |
-| [benjaminasterA/antigravity-awesome-skills](https://github.com/benjaminasterA/antigravity-awesome-skills) | 543 | Python | antigravity-awesome-skills |
+| [benjaminasterA/antigravity-awesome-skills](https://github.com/benjaminasterA/antigravity-awesome-skills) | 545 | Python | antigravity-awesome-skills |
 | [Sibo-Zhao/OpenPraxis](https://github.com/Sibo-Zhao/OpenPraxis) | 416 | Python | An OpenClaw-native knowledge retention skill that turns raw inputs int... |
 | [mattgodbolt/jsbeeb](https://github.com/mattgodbolt/jsbeeb) | 383 | JavaScript | Javascript BBC micro emulator |
 | [kinopeee/windsurf-antigravity-rules](https://github.com/kinopeee/windsurf-antigravity-rules) | 360 | - |  |
@@ -633,4 +633,4 @@ git clone https://github.com/lllray/awesome-skills.git
 
 ---
 
-<p align="center"><sub>✨ 自动整理 · 2026-12-11 20:04:32</sub></p>
+<p align="center"><sub>✨ 自动整理 · 2026-12-12 20:04:43</sub></p>
